@@ -1,0 +1,55 @@
+.tracklist-shell{
+    width: 100%;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+.tracklist-shell.bg-fill{
+    position: fixed;
+    inset: 0;
+    overflow: auto;
+    padding: 32px;
+    z-index: 0;
+}
+
+.tracklist-shell.bg-fill .tracklist-container{
+    pointer-events: auto;
+}
+
+.tracklist-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 32px;
+    margin-top: 20px;
+}
+
+.track-container{
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    cursor: pointer;
+    background: rgb(224, 223, 223);
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+.track-container:hover{
+    transform: scale(1.08) translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.track-container:active{
+    transform: scale(0.98);
+}
+
+.track-error,
+.track-empty{
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #111;
+    padding: 8px 0;
+}
+.img{
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
